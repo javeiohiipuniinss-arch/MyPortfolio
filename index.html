@@ -1,0 +1,789 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Javeio Hiipunii | Software Developer & MCA Candidate</title>
+    <meta name="description"
+        content="Portfolio of Javeio Hiipunii - Software Developer, MCA Candidate at Lovely Professional University specializing in Web Development (PHP, JS, MySQL, React), 3D Game Dev (Python, Ursina), and Software Engineering.">
+    <meta name="author" content="Javeio Hiipunii">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Custom Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Ambient Background Lighting -->
+    <div class="ambient-glow glow-1"></div>
+    <div class="ambient-glow glow-2"></div>
+    <div class="ambient-glow glow-3"></div>
+
+    <!-- Navigation Header -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#hero" class="nav-brand">
+                <span class="brand-accent">&lt;</span>JH<span class="brand-accent"> /&gt;</span>
+                <span class="brand-name">Javeio Hiipunii</span>
+            </a>
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#about" class="nav-link"><i class="fa-solid fa-user nav-icon"></i> About</a>
+                <a href="#skills" class="nav-link"><i class="fa-solid fa-code nav-icon"></i> Skills</a>
+                <a href="#experience" class="nav-link"><i class="fa-solid fa-briefcase nav-icon"></i> Experience</a>
+                <a href="#projects" class="nav-link"><i class="fa-solid fa-folder-open nav-icon"></i> Projects</a>
+                <a href="#education" class="nav-link"><i class="fa-solid fa-graduation-cap nav-icon"></i> Education</a>
+                <a href="#contact" class="nav-link nav-btn"><i class="fa-solid fa-paper-plane nav-icon"></i> Contact</a>
+            </nav>
+
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section" id="hero">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="badge-status">
+                        <span class="status-dot"></span> Available for Developer Roles & Internships
+                    </div>
+
+                    <h1 class="hero-title">
+                        Hi, I'm <span class="gradient-text">Javeio Hiipunii</span>
+                    </h1>
+
+                    <h2 class="hero-subtitle">
+                        I build <span class="typing-text" id="typing-element"></span><span class="cursor">|</span>
+                    </h2>
+
+                    <p class="hero-description">
+                        MCA Candidate at Lovely Professional University with hands-on experience in full-stack web
+                        application development, PHP/MySQL database architecture, and 3D game development. Dedicated to
+                        crafting clean code and high-performance digital solutions.
+                    </p>
+
+                    <div class="hero-meta">
+                        <span class="meta-item"><i class="fa-solid fa-location-dot"></i> Senapati, Manipur / Punjab,
+                            India</span>
+                        <span class="meta-item"><i class="fa-solid fa-envelope"></i> javeiohiipunii.nss@gmail.com</span>
+                    </div>
+
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn btn-primary">
+                            <i class="fa-solid fa-rocket"></i> View My Work
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">
+                            <i class="fa-solid fa-paper-plane"></i> Get In Touch
+                        </a>
+                        <button class="btn btn-outline" id="open-resume-btn">
+                            <i class="fa-solid fa-file-pdf"></i> Resume Preview
+                        </button>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="https://github.com/javeiohiipuniinss-arch" target="_blank" rel="noopener noreferrer"
+                            class="social-icon" title="GitHub">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+                        <a href="https://linkedin.com/in/JaveioHiipunii" target="_blank" rel="noopener noreferrer"
+                            class="social-icon" title="LinkedIn">
+                            <i class="fa-brands fa-linkedin"></i>
+                        </a>
+                        <a href="mailto:javeiohiipunii.nss@gmail.com" class="social-icon" title="Email Direct">
+                            <i class="fa-solid fa-envelope"></i>
+                        </a>
+                        <a href="tel:+917627943432" class="social-icon" title="Phone Call">
+                            <i class="fa-solid fa-phone"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="profile-card">
+                        <div class="avatar-wrapper">
+                            <div class="avatar-ring ring-1"></div>
+                            <div class="avatar-ring ring-2"></div>
+                            <img src="image/profile.png" alt="Javeio Hiipunii Profile Picture" class="profile-avatar">
+                        </div>
+                        <div class="profile-card-details">
+                            <h3 class="profile-name">Javeio Hiipunii</h3>
+                            <p class="profile-role">Full-Stack & Game Developer</p>
+                            <div class="profile-badges">
+                                <span class="badge">PHP / MySQL</span>
+                                <span class="badge">React / JS</span>
+                                <span class="badge">Python / 3D</span>
+                            </div>
+                        </div>
+                        <div class="floating-badge badge-top-right">
+                            <i class="fa-solid fa-code-commit"></i> 3+ Major Projects
+                        </div>
+                        <div class="floating-badge badge-bottom-left">
+                            <i class="fa-solid fa-building-columns"></i> MCA @ LPU
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Bar -->
+        <section class="stats-section">
+            <div class="container stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number">3+</div>
+                    <div class="stat-label">Production Projects</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">1</div>
+                    <div class="stat-label">Software Internship</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">2</div>
+                    <div class="stat-label">CS Degrees (MCA & BCA)</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">8+</div>
+                    <div class="stat-label">Tech Stack Tools</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section class="section about-section" id="about">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag"><i class="fa-solid fa-user"></i> Background</span>
+                    <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="about-grid">
+
+                    <div class="about-card glass-card">
+                        <h3><i class="fa-solid fa-laptop-code"></i> Engineering Journey</h3>
+                        <p>
+                            I am currently pursuing my <strong>Master of Computer Applications (MCA)</strong> at Lovely
+                            Professional University, Punjab. I have a strong interest in software development,
+                            particularly in building functional web applications and exploring different areas of
+                            programming.
+                        </p>
+                        <p>
+                            During my software development internship at <strong>NE Tech Solution</strong>, I gained
+                            practical experience in developing responsive web interfaces, working with PHP backend
+                            functionality, managing MySQL databases, and debugging application modules.
+                        </p>
+                        <p>
+                            My technical interests also include <strong>full-stack web development, database management,
+                                and 3D game development</strong> using Python and the Ursina Engine. I also have
+                            experience with Blender for 3D modelling and enjoy improving my skills through hands-on
+                            projects and learning new technologies.
+                        </p>
+                    </div>
+
+
+                    <div class="about-details glass-card">
+                        <h3><i class="fa-solid fa-address-card"></i> Personal Info & Details</h3>
+                        <ul class="info-list">
+                            <li>
+                                <span class="info-label"><i class="fa-solid fa-user-gear"></i> Full Name:</span>
+                                <span class="info-value">Javeio Hiipunii</span>
+                            </li>
+                            <li>
+                                <span class="info-label"><i class="fa-solid fa-location-dot"></i> Hometown:</span>
+                                <span class="info-value">Thingba Khullen, Senapati, Manipur 795007</span>
+                            </li>
+                            <li>
+                                <span class="info-label"><i class="fa-solid fa-graduation-cap"></i> Current
+                                    Study:</span>
+                                <span class="info-value">MCA (2025–2027), LPU Punjab</span>
+                            </li>
+                            <li>
+                                <span class="info-label"><i class="fa-solid fa-envelope"></i> Email:</span>
+                                <span class="info-value copyable" id="copy-email"
+                                    title="Click to copy email">javeiohiipunii.nss@gmail.com <i
+                                        class="fa-regular fa-copy"></i></span>
+                            </li>
+                            <li>
+                                <span class="info-label"><i class="fa-solid fa-phone"></i> Phone:</span>
+                                <span class="info-value copyable" id="copy-phone" title="Click to copy phone number">+91
+                                    7627943432 <i class="fa-regular fa-copy"></i></span>
+                            </li>
+                            <li>
+                                <span class="info-label"><i class="fa-brands fa-github"></i> GitHub:</span>
+                                <span class="info-value"><a href="https://github.com/javeiohiipuniinss-arch"
+                                        target="_blank">javeiohiipuniinss-arch</a></span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technical Skills Section -->
+        <section class="section skills-section" id="skills">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag"><i class="fa-solid fa-gears"></i> Expertise</span>
+                    <h2 class="section-title">Technical <span class="gradient-text">Skills</span></h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="skills-filter">
+                    <button class="filter-btn active" data-filter="all">All Skills</button>
+                    <button class="filter-btn" data-filter="programming">Programming</button>
+                    <button class="filter-btn" data-filter="web">Web Tech</button>
+                    <button class="filter-btn" data-filter="database">Databases</button>
+                    <button class="filter-btn" data-filter="tools">Tools & Core</button>
+                </div>
+
+                <div class="skills-grid">
+                    <!-- Programming Languages -->
+                    <div class="skill-category glass-card" data-category="programming">
+                        <div class="category-header">
+                            <i class="fa-solid fa-code category-icon"></i>
+                            <h3>Programming Languages</h3>
+                        </div>
+                        <div class="skill-items">
+                            <div class="skill-pill"><i class="fa-solid fa-terminal"></i> C++</div>
+                            <div class="skill-pill"><i class="fa-brands fa-python"></i> Python</div>
+                            <div class="skill-pill"><i class="fa-brands fa-js"></i> JavaScript (ES6+)</div>
+                            <div class="skill-pill"><i class="fa-brands fa-php"></i> PHP</div>
+                        </div>
+                    </div>
+
+                    <!-- Web Development -->
+                    <div class="skill-category glass-card" data-category="web">
+                        <div class="category-header">
+                            <i class="fa-solid fa-globe category-icon"></i>
+                            <h3>Web Development</h3>
+                        </div>
+                        <div class="skill-items">
+                            <div class="skill-pill"><i class="fa-brands fa-html5"></i> HTML5</div>
+                            <div class="skill-pill"><i class="fa-brands fa-css3-alt"></i> CSS3</div>
+                            <div class="skill-pill"><i class="fa-brands fa-react"></i> React.js</div>
+                            <div class="skill-pill"><i class="fa-brands fa-bootstrap"></i> Bootstrap</div>
+                        </div>
+                    </div>
+
+                    <!-- Databases -->
+                    <div class="skill-category glass-card" data-category="database">
+                        <div class="category-header">
+                            <i class="fa-solid fa-database category-icon"></i>
+                            <h3>Databases & Storage</h3>
+                        </div>
+                        <div class="skill-items">
+                            <div class="skill-pill"><i class="fa-solid fa-database"></i> MySQL</div>
+                            <div class="skill-pill"><i class="fa-solid fa-server"></i> SQL Server</div>
+                        </div>
+                    </div>
+
+                    <!-- Developer Tools -->
+                    <div class="skill-category glass-card" data-category="tools">
+                        <div class="category-header">
+                            <i class="fa-solid fa-screwdriver-wrench category-icon"></i>
+                            <h3>Developer Tools</h3>
+                        </div>
+                        <div class="skill-items">
+                            <div class="skill-pill"><i class="fa-brands fa-git-alt"></i> Git</div>
+                            <div class="skill-pill"><i class="fa-brands fa-github"></i> GitHub</div>
+                            <div class="skill-pill"><i class="fa-solid fa-server"></i> XAMPP Server</div>
+                            <div class="skill-pill"><i class="fa-solid fa-cube"></i> Blender 3D</div>
+                        </div>
+                    </div>
+
+                    <!-- Core Computer Science -->
+                    <div class="skill-category glass-card grid-span-2" data-category="tools">
+                        <div class="category-header">
+                            <i class="fa-solid fa-brain category-icon"></i>
+                            <h3>Core Computer Science Concepts</h3>
+                        </div>
+                        <div class="skill-items">
+                            <div class="skill-pill"><i class="fa-solid fa-cubes"></i> Object-Oriented Programming (OOP)
+                            </div>
+                            <div class="skill-pill"><i class="fa-solid fa-table"></i> Database Management Systems (DBMS)
+                            </div>
+                            <div class="skill-pill"><i class="fa-solid fa-microchip"></i> Operating Systems</div>
+                            <div class="skill-pill"><i class="fa-solid fa-network-wired"></i> Computer Networks</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section class="section experience-section" id="experience">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag"><i class="fa-solid fa-briefcase"></i> Work History</span>
+                    <h2 class="section-title">Internship & <span class="gradient-text">Experience</span></h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="timeline">
+                    <div class="timeline-item glass-card">
+                        <div class="timeline-header">
+                            <div class="company-info">
+                                <h3><i class="fa-solid fa-building"></i> NE Tech Solution</h3>
+                                <span class="role-badge">Software Developer Intern</span>
+                            </div>
+                            <div class="timeline-date">
+                                <i class="fa-regular fa-calendar"></i> Jun 2022 – Aug 2022
+                            </div>
+                        </div>
+
+                        <div class="timeline-body">
+                            <ul class="experience-bullets">
+                                <li>Assisted in developing, structuring, and testing responsive web applications
+                                    tailored for client usability.</li>
+                                <li>Executed front-end and back-end integration utilizing <strong>HTML, CSS, JavaScript,
+                                        PHP, and MySQL</strong>.</li>
+                                <li>Collaborated directly with senior developers to analyze client requirements and
+                                    convert them into operational features.</li>
+                                <li>Actively participated in debugging modules, performance testing, and documenting
+                                    software components.</li>
+                            </ul>
+                            <div class="tech-tags">
+                                <span>HTML5</span>
+                                <span>CSS3</span>
+                                <span>JavaScript</span>
+                                <span>PHP</span>
+                                <span>MySQL</span>
+                                <span>Debugging</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="section projects-section" id="projects">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag"><i class="fa-solid fa-folder-open"></i> Portfolio</span>
+                    <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="project-filter">
+                    <button class="proj-filter-btn active" data-proj="all">All Projects</button>
+                    <button class="proj-filter-btn" data-proj="web">Web & Database</button>
+                    <button class="proj-filter-btn" data-proj="game">3D & Game Engine</button>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Project 1: Gamified Habit Tracker -->
+                    <div class="project-card glass-card" data-category="web">
+                        <div class="project-banner banner-habit">
+                            <div class="banner-icon"><i class="fa-solid fa-gamepad"></i></div>
+                            <span class="project-category">PHP / MySQL Full-Stack</span>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-date"><i class="fa-regular fa-calendar"></i> Feb 2025 – Jun 2025</div>
+                            <h3 class="project-title">Gamified Habit Tracker</h3>
+                            <p class="project-desc">
+                                A web application that transforms personal habit building into an engaging RPG
+                                experience with XP progression, streaks, daily quests, and titles.
+                            </p>
+                            <div class="project-tech">
+                                <span>PHP</span>
+                                <span>MySQL</span>
+                                <span>JavaScript</span>
+                                <span>HTML</span>
+                                <span>CSS</span>
+                            </div>
+                            <div class="project-actions">
+                                <button class="btn btn-sm btn-primary view-project-btn" data-project="0">
+                                    <i class="fa-solid fa-circle-info"></i> Project Details
+                                </button>
+                                <a href="https://github.com/javeiohiipuniinss-arch" target="_blank"
+                                    class="btn btn-sm btn-outline">
+                                    <i class="fa-brands fa-github"></i> Repository
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2: 3D FPS Game -->
+                    <div class="project-card glass-card" data-category="game">
+                        <div class="project-banner banner-game">
+                            <div class="banner-icon"><i class="fa-solid fa-vr-cardboard"></i></div>
+                            <span class="project-category">Python & 3D Modeling</span>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-date"><i class="fa-regular fa-calendar"></i> Jan 2023 – May 2023</div>
+                            <h3 class="project-title">3D FPS Game</h3>
+                            <p class="project-desc">
+                                First-person shooter game featuring custom player combat mechanics, weapon switching,
+                                collision detection, enemy entities, and Blender 3D models.
+                            </p>
+                            <div class="project-tech">
+                                <span>Python</span>
+                                <span>Ursina Engine</span>
+                                <span>Blender 3D</span>
+                                <span>Game Design</span>
+                            </div>
+                            <div class="project-actions">
+                                <button class="btn btn-sm btn-primary view-project-btn" data-project="1">
+                                    <i class="fa-solid fa-circle-info"></i> Project Details
+                                </button>
+                                <a href="https://github.com/javeiohiipuniinss-arch" target="_blank"
+                                    class="btn btn-sm btn-outline">
+                                    <i class="fa-brands fa-github"></i> Repository
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3: EV Battery Delivery Management System -->
+                    <div class="project-card glass-card" data-category="web">
+                        <div class="project-banner banner-ev">
+                            <div class="banner-icon"><i class="fa-solid fa-battery-charging"></i></div>
+                            <span class="project-category">Web & CRUD System</span>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-date"><i class="fa-regular fa-calendar"></i> May 2022 – Jun 2022</div>
+                            <h3 class="project-title">EV Battery Delivery Management System</h3>
+                            <p class="project-desc">
+                                Management portal for tracking EV battery inventory, operational delivery records,
+                                customer orders, and warehouse inventory status.
+                            </p>
+                            <div class="project-tech">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                                <span>PHP</span>
+                                <span>MySQL</span>
+                                <span>Bootstrap</span>
+                            </div>
+                            <div class="project-actions">
+                                <button class="btn btn-sm btn-primary view-project-btn" data-project="2">
+                                    <i class="fa-solid fa-circle-info"></i> Project Details
+                                </button>
+                                <a href="https://github.com/javeiohiipuniinss-arch" target="_blank"
+                                    class="btn btn-sm btn-outline">
+                                    <i class="fa-brands fa-github"></i> Repository
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section class="section education-section" id="education">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag"><i class="fa-solid fa-graduation-cap"></i> Academic Path</span>
+                    <h2 class="section-title">Education & <span class="gradient-text">Activities</span></h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="education-grid">
+                    <div class="edu-timeline">
+                        <h3 class="subsection-title"><i class="fa-solid fa-building-columns"></i> Academic
+                            Qualifications</h3>
+
+                        <!-- MCA -->
+                        <div class="edu-card glass-card">
+                            <div class="edu-year">2025 – 2027</div>
+                            <h4 class="edu-degree">Master of Computer Applications (MCA)</h4>
+                            <p class="edu-institution"><i class="fa-solid fa-school"></i> Lovely Professional University
+                            </p>
+                            <div class="edu-details">
+                                <span class="score-badge">CGPA: 6.53</span>
+                                <span class="loc-badge"><i class="fa-solid fa-location-dot"></i> Phagwara, Punjab</span>
+                            </div>
+                        </div>
+
+                        <!-- BCA -->
+                        <div class="edu-card glass-card">
+                            <div class="edu-year">2020 – 2023</div>
+                            <h4 class="edu-degree">Bachelor of Computer Applications (BCA)</h4>
+                            <p class="edu-institution"><i class="fa-solid fa-school"></i> St. Joseph University</p>
+                            <div class="edu-details">
+                                <span class="score-badge">CGPA: 6.10</span>
+                                <span class="loc-badge"><i class="fa-solid fa-location-dot"></i> Chümoukedima,
+                                    Nagaland</span>
+                            </div>
+                        </div>
+
+                        <!-- 12th -->
+                        <div class="edu-card glass-card">
+                            <div class="edu-year">2019 – 2020</div>
+                            <h4 class="edu-degree">12th Higher Secondary (Art & Commerce)</h4>
+                            <p class="edu-institution"><i class="fa-solid fa-school"></i> Don Bosco Hr. Sec. School</p>
+                            <div class="edu-details">
+                                <span class="score-badge">Percentage: 52%</span>
+                                <span class="loc-badge"><i class="fa-solid fa-location-dot"></i> Senapati,
+                                    Manipur</span>
+                            </div>
+                        </div>
+
+                        <!-- 10th -->
+                        <div class="edu-card glass-card">
+                            <div class="edu-year">2017 – 2018</div>
+                            <h4 class="edu-degree">10th Secondary High School</h4>
+                            <p class="edu-institution"><i class="fa-solid fa-school"></i> St. Mary's Cathedral Hr. Sec.
+                                School</p>
+                            <div class="edu-details">
+                                <span class="score-badge">Percentage: 67%</span>
+                                <span class="loc-badge"><i class="fa-solid fa-location-dot"></i> Kohima, Nagaland</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Co-curricular Activities -->
+                    <div class="activities-wrapper">
+                        <h3 class="subsection-title"><i class="fa-solid fa-trophy"></i> Co-curricular Activities</h3>
+
+                        <div class="activity-card glass-card">
+                            <div class="activity-date"><i class="fa-regular fa-calendar-check"></i> March 2022</div>
+                            <h4>2-Day Software Contest</h4>
+                            <p class="activity-org"><i class="fa-solid fa-university"></i> Department of Computer
+                                Science, St. Joseph University</p>
+                            <p class="activity-desc">
+                                Participated in a competitive 2-day software development contest, solving problem
+                                scenarios and showcasing programming implementation under time limits.
+                            </p>
+                        </div>
+
+                        <div class="activity-card glass-card">
+                            <div class="activity-date"><i class="fa-regular fa-calendar-check"></i> February 2022</div>
+                            <h4>Exhibition Excellenza</h4>
+                            <p class="activity-org"><i class="fa-solid fa-university"></i> St. Joseph University</p>
+                            <p class="activity-desc">
+                                Presented tech concepts and software project demonstrations at the annual "Excellenza"
+                                Technical Exhibition.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="section contact-section" id="contact">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag"><i class="fa-solid fa-paper-plane"></i> Connection</span>
+                    <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-info-cards">
+                        <div class="c-info-card glass-card">
+                            <div class="c-icon"><i class="fa-solid fa-envelope"></i></div>
+                            <div class="c-detail">
+                                <h4>Email Me</h4>
+                                <p>javeiohiipunii.nss@gmail.com</p>
+                                <button class="btn-text copy-btn" data-copy="javeiohiipunii.nss@gmail.com">
+                                    <i class="fa-regular fa-copy"></i> Copy Email
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="c-info-card glass-card">
+                            <div class="c-icon"><i class="fa-solid fa-phone"></i></div>
+                            <div class="c-detail">
+                                <h4>Call / WhatsApp</h4>
+                                <p>+91 7627943432</p>
+                                <button class="btn-text copy-btn" data-copy="+917627943432">
+                                    <i class="fa-regular fa-copy"></i> Copy Phone
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="c-info-card glass-card">
+                            <div class="c-icon"><i class="fa-solid fa-location-dot"></i></div>
+                            <div class="c-detail">
+                                <h4>Location</h4>
+                                <p>Thingba Khullen Village, Senapati, Manipur 795007</p>
+                                <span class="c-sub">Currently at LPU Phagwara, Punjab</span>
+                            </div>
+                        </div>
+
+                        <div class="c-info-card glass-card">
+                            <div class="c-icon"><i class="fa-solid fa-share-nodes"></i></div>
+                            <div class="c-detail">
+                                <h4>Social Handles</h4>
+                                <div class="c-socials">
+                                    <a href="https://github.com/javeiohiipuniinss-arch" target="_blank"><i
+                                            class="fa-brands fa-github"></i> GitHub</a>
+                                    <a href="https://linkedin.com/in/JaveioHiipunii" target="_blank"><i
+                                            class="fa-brands fa-linkedin"></i> LinkedIn</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="contact-form-card glass-card">
+                        <h3><i class="fa-solid fa-paper-plane"></i> Send Me a Message</h3>
+                        <form id="contact-form">
+                            <div class="form-group">
+                                <label for="sender-name">Your Name</label>
+                                <input type="text" id="sender-name" placeholder="John Doe" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="sender-email">Your Email</label>
+                                <input type="email" id="sender-email" placeholder="john@example.com" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message-subject">Subject</label>
+                                <input type="text" id="message-subject"
+                                    placeholder="Project Opportunity / Collaboration" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message-body">Message</label>
+                                <textarea id="message-body" rows="4"
+                                    placeholder="Hello Javeio, I would like to discuss..." required></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-block">
+                                <i class="fa-solid fa-paper-plane"></i> Send Message
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <span class="brand-accent">&lt;</span>JH<span class="brand-accent"> /&gt;</span> Javeio Hiipunii
+            </div>
+            <p class="footer-text">
+                Designed & Built with <i class="fa-solid fa-heart heart-icon"></i> by Javeio Hiipunii &copy; 2026.
+            </p>
+            <a href="#hero" class="back-to-top" title="Back to top">
+                <i class="fa-solid fa-arrow-up"></i>
+            </a>
+        </div>
+    </footer>
+
+    <!-- Project Detail Modal Popup -->
+    <div class="modal-overlay" id="project-modal">
+        <div class="modal-container glass-card">
+            <button class="modal-close" id="modal-close-btn">&times;</button>
+            <div class="modal-body" id="modal-content-area">
+                <!-- Dynamically injected via JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Resume Preview Modal Popup -->
+    <div class="modal-overlay" id="resume-modal">
+        <div class="modal-container glass-card resume-modal-container">
+            <button class="modal-close" id="resume-close-btn">&times;</button>
+            <div class="modal-body">
+                <div class="resume-header">
+                    <h2>Javeio Hiipunii</h2>
+                    <p>Thingba Khullen Village, Senapati, Manipur 795007 | +91 7627943432 | javeiohiipunii.nss@gmail.com
+                    </p>
+                    <div class="resume-links">
+                        <a href="https://linkedin.com/in/JaveioHiipunii" target="_blank"><i
+                                class="fa-brands fa-linkedin"></i> LinkedIn</a>
+                        <a href="https://github.com/javeiohiipuniinss-arch" target="_blank"><i
+                                class="fa-brands fa-github"></i> GitHub</a>
+                    </div>
+                </div>
+                <hr class="resume-divider">
+                <div class="resume-section">
+                    <h3>Internship</h3>
+                    <p><strong>NE Tech Solution | Intern</strong> (Jun 2022 – Aug 2022)</p>
+                    <ul>
+                        <li>Assisted in developing and testing responsive web applications.</li>
+                        <li>Worked on front-end and back-end development using HTML, CSS, JavaScript, PHP, and MySQL.
+                        </li>
+                        <li>Collaborated with developers to understand client requirements and implement features.</li>
+                        <li>Participated in debugging and documentation of software modules.</li>
+                    </ul>
+                </div>
+                <div class="resume-section">
+                    <h3>Projects</h3>
+                    <p><strong>Gamified Habit Tracker | HTML, CSS, JS, MySQL, PHP</strong> (Feb 2025 – Jun 2025)</p>
+                    <ul>
+                        <li>Implemented session-based authentication and user profile management using PHP and MySQL.
+                        </li>
+                        <li>Engineered an XP and level-progression mechanism tied to habit completion and streaks.</li>
+                        <li>Integrated daily quests, leaderboards, RPG class progression, badges, and titles into the
+                            application.</li>
+                        <li>Structured relational database tables for users, habits, quests, XP, streaks, and
+                            progression data.</li>
+                    </ul>
+                    <p><strong>3D FPS Game | Python, Ursina Engine, Blender</strong> (Jan 2023 – May 2023)</p>
+                    <ul>
+                        <li>Programmed player movement, shooting, weapon switching, and collision detection using Python
+                            and Ursina.</li>
+                        <li>Configured projectile spawning and hit detection for player–enemy combat interactions.</li>
+                        <li>Established enemy entities, gameplay scoring, and kill-based progression mechanics.</li>
+                        <li>Modeled custom terrain and 3D game assets in Blender for integration into game environment.
+                        </li>
+                    </ul>
+                    <p><strong>EV Battery Delivery Management System | HTML, CSS, JS, MySQL, PHP</strong> (May 2022 –
+                        Jun 2022)</p>
+                    <ul>
+                        <li>Executed CRUD operations using PHP and MySQL for battery inventory and delivery records.
+                        </li>
+                        <li>Connected front-end forms with PHP backend logic for processing and storing operational
+                            data.</li>
+                        <li>Managed inventory and delivery tracking modules for battery movement and records.</li>
+                        <li>Optimized responsive interfaces using Bootstrap and JavaScript.</li>
+                    </ul>
+                </div>
+                <div class="resume-section">
+                    <h3>Technical Skills</h3>
+                    <p><strong>Programming:</strong> C++, Python, JavaScript, PHP</p>
+                    <p><strong>Web:</strong> HTML, CSS, React.js, Bootstrap</p>
+                    <p><strong>Databases:</strong> MySQL, SQL Server</p>
+                    <p><strong>Tools:</strong> Git, GitHub, XAMPP</p>
+                    <p><strong>Core Concepts:</strong> OOP, DBMS, Operating Systems, Computer Networks</p>
+                </div>
+                <div class="resume-section">
+                    <h3>Education</h3>
+                    <p><strong>Lovely Professional University</strong> (2025 - 2027) - MCA | CGPA: 6.53 | Phagwara,
+                        Punjab</p>
+                    <p><strong>St. Joseph University</strong> (2020 - 2023) - BCA | CGPA: 6.10 | Chümoukedima, Nagaland
+                    </p>
+                    <p><strong>Don Bosco Hr. Sec. School</strong> (2019 - 2020) - 12th Commerce | Percentage: 52% |
+                        Senapati, Manipur</p>
+                    <p><strong>St. Mary's Cathedral Hr. Sec. School</strong> (2017 - 2018) - 10th | Percentage: 67% |
+                        Kohima, Nagaland</p>
+                </div>
+                <div class="resume-actions">
+                    <button class="btn btn-primary" onclick="window.print()"><i class="fa-solid fa-print"></i> Print /
+                        Save as PDF</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification Container -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <!-- JavaScript File -->
+    <script src="script.js"></script>
+</body>
+
+</html>
